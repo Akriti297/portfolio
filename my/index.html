@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Akriti Srivastava, B.Tech Computer Science student specializing in AI & Data Science at REVA University. Learning Python, C, and solving problems.">
+    <title>Akriti Srivastava | Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Patterns -->
+    <div class="bg-grid-pattern"></div>
+    <div class="bg-gradient-orb orb-1"></div>
+    <div class="bg-gradient-orb orb-2"></div>
+
+    <!-- Navigation Header -->
+    <header class="main-header">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">&lt;</span>akriti.dev<span class="logo-accent"> /&gt;</span>
+            </a>
+            
+            <nav class="desktop-nav">
+                <ul>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#education" class="nav-link">Education</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#journey" class="nav-link">Journey</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#contact" class="btn btn-nav">Connect</a></li>
+                </ul>
+            </nav>
+
+            <button class="mobile-nav-toggle" aria-label="Toggle Navigation" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-drawer">
+        <nav class="mobile-nav">
+            <ul>
+                <li><a href="#about" class="mobile-nav-link">About</a></li>
+                <li><a href="#education" class="mobile-nav-link">Education</a></li>
+                <li><a href="#skills" class="mobile-nav-link">Skills</a></li>
+                <li><a href="#journey" class="mobile-nav-link">Journey</a></li>
+                <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
+                <li><a href="#contact" class="mobile-nav-link btn btn-mobile-nav">Connect</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <span class="badge-dot"></span>
+                        <span class="badge-text">First-Year Computer Science Student</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="gradient-text">Akriti Srivastava</span>
+                    </h1>
+                    <div class="hero-roles">
+                        <span id="typewriter-text"></span><span class="typewriter-cursor"></span>
+                    </div>
+                    <p class="hero-tagline">
+                        A first-year B.Tech student specializing in Artificial Intelligence and Data Science (AIDS) at REVA University. Passionate about problem-solving, exploring algorithms, and building core programming fundamentals.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">View Portfolio</a>
+                        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                    </div>
+                    <div class="hero-scroll-indicator">
+                        <span class="mouse">
+                            <span class="wheel"></span>
+                        </span>
+                        <span class="scroll-text">Scroll to explore</span>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper">
+                    <div class="profile-circle-container">
+                        <img src="profile.jpg" alt="Akriti Srivastava Profile Avatar" class="profile-img" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-number">01 /</span>
+                    <h2 class="section-title">About Me</h2>
+                    <p class="section-subtitle">A glimpse into my background, academic drive, and core interests.</p>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p class="about-paragraph">
+                            I am currently pursuing my B.Tech in <span class="about-highlight">Artificial Intelligence and Data Science (AIDS)</span> at <span class="about-highlight">REVA University</span>, Bangalore. Technology has always fascinated me, and stepping into the field of computer science is the beginning of my journey to understand and develop intelligent software systems.
+                        </p>
+                        <br>
+                        <p class="about-paragraph">
+                            Having completed my schooling (PUC) from <span class="about-highlight">Kendriya Vidyalaya Air Force Station Yelahanka</span>, I brought a strong mathematical and logical foundation into my college coursework. As a motivated beginner, I am spending my first year mastering coding fundamentals, structuring algorithms, and experimenting with logic structures.
+                        </p>
+                        <br>
+                        <p class="about-paragraph">
+                            I believe in consistent learning, debugging errors step-by-step, and growing a versatile developer mindset. Beyond my studies, I am eager to participate in collaborative learning opportunities, coding communities, and starter internships.
+                        </p>
+                    </div>
+
+                    <div class="about-interests-grid">
+                        <div class="interest-card">
+                            <div class="interest-icon-box">
+                                <svg class="interest-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="16 18 22 12 16 6"></polyline>
+                                    <polyline points="8 6 2 12 8 18"></polyline>
+                                </svg>
+                            </div>
+                            <h3 class="interest-title">Programming</h3>
+                            <p class="interest-desc">Mastering C and Python syntax, memory operations, and OOP logic.</p>
+                        </div>
+
+                        <div class="interest-card">
+                            <div class="interest-icon-box">
+                                <svg class="interest-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+                                    <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                                </svg>
+                            </div>
+                            <h3 class="interest-title">Problem Solving</h3>
+                            <p class="interest-desc">Analyzing mathematical models and dry-running procedural algorithms.</p>
+                        </div>
+
+                        <div class="interest-card">
+                            <div class="interest-icon-box">
+                                <svg class="interest-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                                    <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                                    <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                                </svg>
+                            </div>
+                            <h3 class="interest-title">AI & Data Science</h3>
+                            <p class="interest-desc">Exploring basic statistics, automation, and intelligent models.</p>
+                        </div>
+
+                        <div class="interest-card">
+                            <div class="interest-icon-box">
+                                <svg class="interest-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                                </svg>
+                            </div>
+                            <h3 class="interest-title">Open Source</h3>
+                            <p class="interest-desc">Learning Git, command-line control, and project collaboration.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section education-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-number">02 /</span>
+                    <h2 class="section-title">Education</h2>
+                    <p class="section-subtitle">My academic milestones and current educational focus.</p>
+                </div>
+                
+                <div class="timeline-container">
+                    <div class="timeline-line"></div>
+                    
+                    <!-- B.Tech Card -->
+                    <div class="timeline-item reveal-on-scroll">
+                        <div class="timeline-marker">
+                            <span class="marker-core"></span>
+                        </div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2025 – Present</span>
+                            <h3 class="timeline-title">B.Tech in Computer Science (AI & Data Science)</h3>
+                            <div class="timeline-institution">REVA University</div>
+                            <p class="timeline-text">
+                                Focus on foundational computer science principles, structure programming with C, discrete mathematics, digital design, and Python application modules. Currently a first-year student building a solid technical foundation.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Schooling Card -->
+                    <div class="timeline-item reveal-on-scroll">
+                        <div class="timeline-marker">
+                            <span class="marker-core"></span>
+                        </div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Completed in 2025</span>
+                            <h3 class="timeline-title">Pre-University Course (PUC)</h3>
+                            <div class="timeline-institution">Kendriya Vidyalaya Air Force Station Yelahanka, Bangalore</div>
+                            <p class="timeline-text">
+                                Formed a strong analytical core, specializing in Science subjects. Developed deep mathematical, logical, and structural reasoning skills useful for software engineering.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section skills-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-number">03 /</span>
+                    <h2 class="section-title">Technical Skills</h2>
+                    <p class="section-subtitle">Languages and methodologies I am currently practicing and learning.</p>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Problem Solving Card -->
+                    <div class="skill-card">
+                        <div class="skill-icon-wrapper">
+                            <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <path d="M12 16v-4m0-4h.01" stroke-linecap="round" stroke-linejoin="round"></path>
+                            </svg>
+                        </div>
+                        <h3 class="skill-name">Problem Solving</h3>
+                        <p class="skill-description">Formulating procedural logic steps, structural analysis, and algorithm dry-running.</p>
+                        
+                        <div class="skill-progress-container">
+                            <div class="skill-progress-meta">
+                                <span class="skill-progress-label">Proficiency</span>
+                                <span class="skill-progress-pct">80%</span>
+                            </div>
+                            <div class="skill-progress-bg">
+                                <div class="skill-progress-fill" style="--target-width: 80%;"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Python Card -->
+                    <div class="skill-card">
+                        <div class="skill-icon-wrapper">
+                            <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" stroke-linecap="round" stroke-linejoin="round"></path>
+                            </svg>
+                        </div>
+                        <h3 class="skill-name">Python Programming</h3>
+                        <p class="skill-description">Writing simple scripts, automation logic, data formats parsing, and basic functional modules.</p>
+                        
+                        <div class="skill-progress-container">
+                            <div class="skill-progress-meta">
+                                <span class="skill-progress-label">Proficiency</span>
+                                <span class="skill-progress-pct">75%</span>
+                            </div>
+                            <div class="skill-progress-bg">
+                                <div class="skill-progress-fill" style="--target-width: 75%;"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- C Programming Card -->
+                    <div class="skill-card">
+                        <div class="skill-icon-wrapper">
+                            <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M16 18a6 6 0 0 1-6-6v0a6 6 0 0 1 6-6M9 12h1" stroke-linecap="round" stroke-linejoin="round"></path>
+                            </svg>
+                        </div>
+                        <h3 class="skill-name">C Programming</h3>
+                        <p class="skill-description">Understanding structured syntax, variables scopes, condition loops, and memory principles.</p>
+                        
+                        <div class="skill-progress-container">
+                            <div class="skill-progress-meta">
+                                <span class="skill-progress-label">Proficiency</span>
+                                <span class="skill-progress-pct">70%</span>
+                            </div>
+                            <div class="skill-progress-bg">
+                                <div class="skill-progress-fill" style="--target-width: 70%;"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Frontend Web Card -->
+                    <div class="skill-card">
+                        <div class="skill-icon-wrapper">
+                            <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M12 4l9 2-2 12-7 2-7-2-2-12 9-2z" stroke-linecap="round" stroke-linejoin="round"></path>
+                            </svg>
+                        </div>
+                        <h3 class="skill-name">Frontend Basics</h3>
+                        <p class="skill-description">Designing layouts using HTML5, responsive CSS3 grids, flexbox, and basic client JavaScript DOM.</p>
+                        
+                        <div class="skill-progress-container">
+                            <div class="skill-progress-meta">
+                                <span class="skill-progress-label">Proficiency</span>
+                                <span class="skill-progress-pct">60%</span>
+                            </div>
+                            <div class="skill-progress-bg">
+                                <div class="skill-progress-fill" style="--target-width: 60%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Journey Section -->
+        <section id="journey" class="section journey-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-number">04 /</span>
+                    <h2 class="section-title">Academic & Learning Journey</h2>
+                    <p class="section-subtitle">How I am building my foundation in computer science and technology.</p>
+                </div>
+
+                <div class="journey-grid">
+                    <!-- Card 1 -->
+                    <div class="journey-card">
+                        <span class="journey-step">01. Setup & Fundamentals</span>
+                        <h3 class="journey-title">Setting Up My Dev Workspace</h3>
+                        <p class="journey-text">
+                            Learned to navigate the Unix shell terminal, manage directory trees, configure code editors (VS Code), and establish code backups using the Git commands and GitHub workflow.
+                        </p>
+                        <span class="journey-badge">Completed</span>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="journey-card">
+                        <span class="journey-step">02. Structural Programming</span>
+                        <h3 class="journey-title">Mastering C Language Loops</h3>
+                        <p class="journey-text">
+                            Delved into structural syntax, working with primitive arrays, nested loops, conditional flow branching, pointer addresses, and understanding how data is handled at runtime.
+                        </p>
+                        <span class="journey-badge">In Progress</span>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="journey-card">
+                        <span class="journey-step">03. Python Automation</span>
+                        <h3 class="journey-title">Writing Practical Python Scripts</h3>
+                        <p class="journey-text">
+                            Applying programming basics to solve automation tasks: file read/write operations, random generators, mathematical computation loops, and CLI text-based user prompts.
+                        </p>
+                        <span class="journey-badge">In Progress</span>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="journey-card">
+                        <span class="journey-step">04. Next Steps</span>
+                        <h3 class="journey-title">Future Focus & Collaboration</h3>
+                        <p class="journey-text">
+                            Aiming to learn Data Structures and Algorithms (DSA), building web interfaces, contributing to student programming projects, and finding beginner-level internships.
+                        </p>
+                        <span class="journey-badge">Scheduled</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section projects-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-number">05 /</span>
+                    <h2 class="section-title">Projects Showcase</h2>
+                    <p class="section-subtitle">Early concept project blueprints and practice applications under active development.</p>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card">
+                        <div class="project-top">
+                            <div class="project-header">
+                                <span class="project-category">Python / Scripting</span>
+                                <span class="project-badge">Concept</span>
+                            </div>
+                            <h3 class="project-title">Python Mini Projects</h3>
+                            <p class="project-description">
+                                A compilation of CLI-based scripts: text calculators, automated file sorters, and number guessing games designed to practice syntax logic and data types operations.
+                            </p>
+                        </div>
+                        <div class="project-footer">
+                            <span class="project-status">Coming Soon</span>
+                            <span class="project-icon-code">&lt;/&gt;</span>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card">
+                        <div class="project-top">
+                            <div class="project-header">
+                                <span class="project-category">C Language / System</span>
+                                <span class="project-badge">Blueprint</span>
+                            </div>
+                            <h3 class="project-title">C Practice Utilities</h3>
+                            <p class="project-description">
+                                Foundational console apps: custom sorting algorithms implementations, student record management grids using structures, and basic string processors.
+                            </p>
+                        </div>
+                        <div class="project-footer">
+                            <span class="project-status">Coming Soon</span>
+                            <span class="project-icon-code">&lt;/&gt;</span>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card">
+                        <div class="project-top">
+                            <div class="project-header">
+                                <span class="project-category">AI & Data / Statistics</span>
+                                <span class="project-badge">Research</span>
+                            </div>
+                            <h3 class="project-title">Beginner AI Explorations</h3>
+                            <p class="project-description">
+                                Basic python scripts using NumPy and Pandas to inspect local CSV datasets, compute simple stats summaries, and plot data variables distribution charts.
+                            </p>
+                        </div>
+                        <div class="project-footer">
+                            <span class="project-status">Coming Soon</span>
+                            <span class="project-icon-code">&lt;/&gt;</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-number">06 /</span>
+                    <h2 class="section-title">Get In Touch</h2>
+                    <p class="section-subtitle">Feel free to connect, ask questions, or discuss collaborative learning opportunities.</p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info-col">
+                        <!-- Github Link -->
+                        <a href="https://github.com/Akriti297" target="_blank" rel="noopener noreferrer" class="contact-card">
+                            <div class="contact-icon-wrapper">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                                </svg>
+                            </div>
+                            <div class="contact-info">
+                                <span class="contact-label">GitHub</span>
+                                <span class="contact-value">github.com/Akriti297</span>
+                            </div>
+                        </a>
+
+                        <!-- LinkedIn Link -->
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="contact-card">
+                            <div class="contact-icon-wrapper">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"></path>
+                                    <circle cx="4" cy="4" r="2"></circle>
+                                </svg>
+                            </div>
+                            <div class="contact-info">
+                                <span class="contact-label">LinkedIn</span>
+                                <span class="contact-value">linkedin.com/in/akriti-srivastava</span>
+                            </div>
+                        </a>
+
+                        <!-- Email Link -->
+                        <a href="mailto:hupi290706@gmail.com" class="contact-card">
+                            <div class="contact-icon-wrapper">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                    <polyline points="22,6 12,13 2,6"></polyline>
+                                </svg>
+                            </div>
+                            <div class="contact-info">
+                                <span class="contact-label">Email</span>
+                                <span class="contact-value">hupi290706@gmail.com</span>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="contact-form-card">
+                        <form id="contact-form" action="#" method="POST">
+                            <div class="form-group-row">
+                                <div class="form-group">
+                                    <label for="form-name">Name</label>
+                                    <input type="text" id="form-name" class="form-control" placeholder="Your name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="form-email">Email</label>
+                                    <input type="email" id="form-email" class="form-control" placeholder="Your email address" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-message">Message</label>
+                                <textarea id="form-message" class="form-control" placeholder="Your message..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-form-submit">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <p class="footer-copy">&copy; 2026 Akriti Srivastava. All rights reserved. Designed for Akriti Srivastava.</p>
+            <div class="footer-meta">
+                <span class="status-indicator"></span>
+                <span class="meta-text">Site updated: June 2026</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
